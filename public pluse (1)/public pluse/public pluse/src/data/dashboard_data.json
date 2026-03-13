@@ -1,0 +1,116 @@
+{
+  "stats": [
+    {
+      "id": "total",
+      "label": "Total Cases",
+      "value": 462817,
+      "change": "+0%",
+      "trend": "up",
+      "color": "primary"
+    },
+    {
+      "id": "ontime",
+      "label": "On-time",
+      "value": 402068,
+      "change": "+0%",
+      "trend": "up",
+      "color": "success"
+    },
+    {
+      "id": "risk",
+      "label": "At Risk",
+      "value": 8749,
+      "change": "+0%",
+      "trend": "down",
+      "color": "warning"
+    },
+    {
+      "id": "delayed",
+      "label": "Delayed",
+      "value": 52000,
+      "change": "+0%",
+      "trend": "down",
+      "color": "destructive"
+    }
+  ],
+  "departments": [
+    {
+      "name": "VRO",
+      "cases": 266726,
+      "avgTime": "5.5 days"
+    },
+    {
+      "name": "RIA",
+      "cases": 156742,
+      "avgTime": "3.9 days"
+    },
+    {
+      "name": "Tahsildar",
+      "cases": 275497,
+      "avgTime": "28.2 days"
+    }
+  ],
+  "recentCases": [
+    {
+      "id": "CS-2024-1000",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 3.3
+    },
+    {
+      "id": "CS-2024-1001",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 3.3
+    },
+    {
+      "id": "CS-2024-1002",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 0.0
+    },
+    {
+      "id": "CS-2024-1003",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 0.0
+    },
+    {
+      "id": "CS-2024-1004",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 33.3
+    },
+    {
+      "id": "CS-2024-1005",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 16.7
+    },
+    {
+      "id": "CS-2024-1006",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 16.7
+    },
+    {
+      "id": "CS-2024-1007",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 13.3
+    },
+    {
+      "id": "CS-2024-1008",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 13.3
+    },
+    {
+      "id": "CS-2024-1009",
+      "district": "YSR KADAPA",
+      "status": "on-time",
+      "progress": 60.0
+    }
+  ],
+  "lastUpdated": "2025-12-23T02:57:46.364180"
+}

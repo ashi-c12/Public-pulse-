@@ -1,0 +1,294 @@
+/* 1. Import goes FIRST (Must be at the very top) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* 2. Tailwind directives come AFTER the import */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 220 60% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 60% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 60% 10%;
+
+    --primary: 220 70% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 20% 94%;
+    --secondary-foreground: 220 60% 20%;
+
+    --muted: 210 15% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 190 80% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 145 65% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 10%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 70% 35%;
+
+    --radius: 0.75rem;
+
+    /* 3D and Glass Effects */
+    --glass-bg: 0 0% 100% / 0.7;
+    --glass-border: 0 0% 100% / 0.3;
+    --glass-shadow: 220 60% 10% / 0.08;
+    --glow-primary: 220 70% 50% / 0.4;
+    --glow-accent: 190 80% 50% / 0.4;
+    --glow-success: 145 65% 45% / 0.4;
+    --glow-warning: 35 90% 55% / 0.4;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(220 70% 35%), hsl(200 80% 40%));
+    --gradient-hero: linear-gradient(180deg, hsl(210 20% 98%), hsl(220 30% 95%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 97%));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.8), hsl(0 0% 100% / 0.4));
+
+    /* Sidebar */
+    --sidebar-background: 220 60% 12%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 190 80% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 50% 20%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 220 40% 20%;
+    --sidebar-ring: 190 80% 50%;
+  }
+
+  .dark {
+    --background: 220 40% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 220 35% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 220 35% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 200 80% 55%;
+    --primary-foreground: 220 40% 8%;
+
+    --secondary: 220 30% 18%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 220 25% 16%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 190 85% 50%;
+    --accent-foreground: 220 40% 8%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 145 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 35 85% 50%;
+    --warning-foreground: 0 0% 10%;
+
+    --border: 220 25% 20%;
+    --input: 220 25% 20%;
+    --ring: 200 80% 55%;
+
+    /* 3D and Glass Effects - Dark */
+    --glass-bg: 220 35% 15% / 0.8;
+    --glass-border: 220 30% 25% / 0.5;
+    --glass-shadow: 220 60% 5% / 0.3;
+    --glow-primary: 200 80% 55% / 0.5;
+    --glow-accent: 190 85% 55% / 0.5;
+    --glow-success: 145 70% 50% / 0.5;
+    --glow-warning: 35 85% 55% / 0.5;
+
+    /* Gradients - Dark */
+    --gradient-primary: linear-gradient(135deg, hsl(200 80% 50%), hsl(220 70% 45%));
+    --gradient-hero: linear-gradient(180deg, hsl(220 40% 8%), hsl(220 35% 12%));
+    --gradient-card: linear-gradient(145deg, hsl(220 35% 14%), hsl(220 35% 10%));
+    --gradient-glass: linear-gradient(135deg, hsl(220 35% 18% / 0.9), hsl(220 35% 12% / 0.6));
+
+    /* Sidebar - Dark */
+    --sidebar-background: 220 50% 6%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 190 85% 55%;
+    --sidebar-primary-foreground: 220 40% 8%;
+    --sidebar-accent: 220 40% 15%;
+    --sidebar-accent-foreground: 210 20% 95%;
+    --sidebar-border: 220 35% 15%;
+    --sidebar-ring: 190 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  /* Ensure custom selects never overflow their containers */
+  .select-3d {
+    width: 100% !important;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .select-3d option {
+    white-space: normal;
+    word-wrap: break-word;
+    max-width: 100vw;
+    overflow-wrap: break-word;
+  }
+
+  /* Native select dropdown styling for all screen sizes */
+  select {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  select option {
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100vw;
+  }
+
+  /* Prevent dropdown menus from exceeding viewport */
+  @media (max-width: 640px) {
+    select {
+      font-size: 16px; /* Prevents zoom on iOS */
+    }
+  }
+}
+
+@layer utilities {
+  /* 3D Card Effect */
+  .card-3d {
+    @apply relative transition-all duration-300 ease-out;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+  }
+
+  .card-3d:hover {
+    transform: translateY(-8px) rotateX(2deg) rotateY(-2deg);
+    box-shadow: 
+      0 20px 40px -15px hsl(var(--glass-shadow)),
+      0 0 30px -10px hsl(var(--glow-primary));
+  }
+
+  /* Glass Effect */
+  .glass {
+    @apply backdrop-blur-xl border;
+    background: linear-gradient(135deg, hsl(var(--glass-bg)), hsl(var(--glass-bg)));
+    border-color: hsl(var(--glass-border));
+  }
+
+  .glass-strong {
+    @apply backdrop-blur-2xl border;
+    background: hsl(var(--glass-bg));
+    border-color: hsl(var(--glass-border));
+  }
+
+  /* Glow Effects */
+  .glow-primary {
+    box-shadow: 0 0 30px hsl(var(--glow-primary));
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 30px hsl(var(--glow-accent));
+  }
+
+  .glow-success {
+    box-shadow: 0 0 30px hsl(var(--glow-success));
+  }
+
+  .glow-warning {
+    box-shadow: 0 0 30px hsl(var(--glow-warning));
+  }
+
+  /* Text Gradient */
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  /* Floating Animation */
+  .float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  /* Pulse Glow */
+  .pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 20px hsl(var(--glow-primary)); }
+    50% { box-shadow: 0 0 40px hsl(var(--glow-primary)); }
+  }
+
+  /* Shimmer Effect */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(0 0% 100% / 0.1) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+
+  /* Grid Pattern */
+  .grid-pattern {
+    background-image: 
+      linear-gradient(hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* Radial Gradient Overlay */
+  .radial-overlay {
+    background: radial-gradient(
+      ellipse at 50% 0%,
+      hsl(var(--glow-primary)) 0%,
+      transparent 50%
+    );
+  }
+}

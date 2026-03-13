@@ -1,0 +1,11 @@
+#PS C:\Users\ASUS\Downloads\public pluse (1)\Public PLuse> cd " public pluse"
+#npm run dev
+#python -m uvicorn process_data:app --reload
+#dir to check all the files under foler in one go
+#python build_database.py
+#python train_model.py
+#python process_data.py
+#nspect.py is used to check all the columns from each file
+#netstat -ano | findstr :8000 to ccheck if any other port is active
+#taskkill /PID 23064 /F  if active then kill by this command
+#pip install xlsxwriter for xlxs report through email
